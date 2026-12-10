@@ -42,6 +42,9 @@ The SVM is the better default: same sensitivity with fewer false alarms. The CNN
 ### Evaluation protocol
 Patient-specific cross-validation. Each fold holds out one seizure recording plus an even share of that patient's seizure-free recordings, trains on the rest, then replays the held-out hours second by second. Across folds every recording is tested exactly once, so false alarms per hour are measured on the patient's full 20–50 hours, not on a balanced sample.
 
+### Input validation (OCaml)
+Before a recording enters the pipeline, `tools/edfcheck` checks it: header integrity, truncated files, all 18 montage channels present, 256 Hz sampling, calibration ranges, flat (disconnected) leads and amplifier clipping. All 164 recordings used here pass. A file cut short is rejected with the number of missing seconds.
+
 ### Real-time check
 `scripts/stream_demo.py` replays a held-out recording through `StreamingDetector`, which uses causal filters with carried state (no look-ahead, as on a device). On `chb01_03` the alarm fires **7 s after onset** with no false alarms in the hour, at **0.86 ms per 1 s step** (median, p95 1.3 ms) on a 2-core cloud CPU.
 
@@ -50,6 +53,7 @@ Patient-specific cross-validation. Each fold holds out one seizure recording plu
 ```bash
 pip install -r requirements.txt
 python scripts/download_chbmit.py                  # ~7.7 GB from PhysioNet, 5 patients
+(cd tools/edfcheck && dune build) && tools/edfcheck/_build/default/bin/main.exe data/raw/*/*.edf
 python scripts/build_cache.py                      # filtering, windows, features (~3 min)
 python scripts/run_cv.py --model svm               # ~1 min
 python scripts/run_cv.py --model cnn               # ~35 min on 2 CPU cores
@@ -77,6 +81,7 @@ scripts/          download, cache, cross-validation, figures, streaming demo, ON
 results/          summary.json, results_table.md, ONNX model and latency
 docs/             figures
 hardware/         Jetson and PYNQ-Z2 notes
+tools/edfcheck/   OCaml EDF validator (dune project, tests included)
 tests/            unit tests
 ```
 

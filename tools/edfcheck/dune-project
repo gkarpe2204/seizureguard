@@ -1,0 +1,7 @@
+(lang dune 3.0)
+(name edfcheck)
+(generate_opam_files true)
+(package
+ (name edfcheck)
+ (synopsis "Validate EEG recordings (EDF) before they enter the SeizureGuard pipeline")
+ (depends (ocaml (>= 4.14)) dune))

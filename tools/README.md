@@ -20,7 +20,7 @@ Exit code: 0 if every file is usable, 1 if any file has an error, 2 for bad usag
 ### Build and run
 
 ```bash
-sudo apt install ocaml dune          # or: opam install dune
+sudo apt install ocaml ocaml-dune          # or: opam install dune
 cd tools/edfcheck
 dune build
 dune test                            # 10 tests on synthetic EDF files

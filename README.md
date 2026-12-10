@@ -1,5 +1,7 @@
 # SeizureGuard
 
+[![tests](https://github.com/gkarpe2204/seizureguard/actions/workflows/tests.yml/badge.svg)](https://github.com/gkarpe2204/seizureguard/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 Real-time seizure detection from scalp EEG, built to run on small edge devices inside a wearable. This repository holds the detection pipeline, evaluated end to end on the public **CHB-MIT Scalp EEG Database**.
 
 ![Held-out seizure with detector scores](docs/example_detection.png)
@@ -107,3 +109,7 @@ Raw data is not included in this repository; `scripts/download_chbmit.py` fetche
 SeizureGuard is a wearable design: EEG electrodes in everyday headwear, light sensors that warn about flashing lights, and alerts to emergency contacts with location when a seizure is detected. NVIDIA-sponsored (hardware and technical guidance). Presented at the 2026 NJAM Trainee Research Symposium.
 
 Gaurang Karpe · [LinkedIn](https://www.linkedin.com/in/gaurangkarpe)
+
+## License
+
+MIT. Device firmware and hardware designs are kept in a separate private repository.

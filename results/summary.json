@@ -1,0 +1,110 @@
+{
+ "svm": {
+  "overall": {
+   "seizures": 31,
+   "detected": 31,
+   "sensitivity": 1.0,
+   "false_alarms": 106,
+   "hours": 187.54083333333332,
+   "fa_per_hour": 0.5652102431026133,
+   "median_latency_s": 3.0,
+   "mean_latency_s": 5.096774193548387
+  },
+  "per_patient": {
+   "chb01": {
+    "seizures": 7,
+    "detected": 7,
+    "false_alarms": 15,
+    "hours": 40.54055555555555,
+    "fa_per_hour": 0.3699998629630138,
+    "median_latency_s": 4.0
+   },
+   "chb03": {
+    "seizures": 7,
+    "detected": 7,
+    "false_alarms": 23,
+    "hours": 37.9911111111111,
+    "fa_per_hour": 0.6054047730463268,
+    "median_latency_s": 3.0
+   },
+   "chb05": {
+    "seizures": 5,
+    "detected": 5,
+    "false_alarms": 0,
+    "hours": 38.99194444444444,
+    "fa_per_hour": 0.0,
+    "median_latency_s": 8.0
+   },
+   "chb08": {
+    "seizures": 5,
+    "detected": 5,
+    "false_alarms": 51,
+    "hours": 20.000833333333322,
+    "fa_per_hour": 2.5498937544269005,
+    "median_latency_s": 8.0
+   },
+   "chb10": {
+    "seizures": 7,
+    "detected": 7,
+    "false_alarms": 17,
+    "hours": 50.016388888888905,
+    "fa_per_hour": 0.3398885920725983,
+    "median_latency_s": 3.0
+   }
+  }
+ },
+ "cnn": {
+  "overall": {
+   "seizures": 31,
+   "detected": 31,
+   "sensitivity": 1.0,
+   "false_alarms": 170,
+   "hours": 187.54083333333332,
+   "fa_per_hour": 0.9064692578060778,
+   "median_latency_s": 3.0,
+   "mean_latency_s": 4.483870967741935
+  },
+  "per_patient": {
+   "chb01": {
+    "seizures": 7,
+    "detected": 7,
+    "false_alarms": 10,
+    "hours": 40.54055555555555,
+    "fa_per_hour": 0.24666657530867586,
+    "median_latency_s": 4.0
+   },
+   "chb03": {
+    "seizures": 7,
+    "detected": 7,
+    "false_alarms": 13,
+    "hours": 37.9911111111111,
+    "fa_per_hour": 0.34218530650444556,
+    "median_latency_s": 3.0
+   },
+   "chb05": {
+    "seizures": 5,
+    "detected": 5,
+    "false_alarms": 2,
+    "hours": 38.99194444444444,
+    "fa_per_hour": 0.05129264591689167,
+    "median_latency_s": 5.0
+   },
+   "chb08": {
+    "seizures": 5,
+    "detected": 5,
+    "false_alarms": 121,
+    "hours": 20.000833333333322,
+    "fa_per_hour": 6.0497479271697046,
+    "median_latency_s": 3.0
+   },
+   "chb10": {
+    "seizures": 7,
+    "detected": 7,
+    "false_alarms": 24,
+    "hours": 50.016388888888905,
+    "fa_per_hour": 0.4798427182201388,
+    "median_latency_s": 3.0
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+torch>=2.2
+pyedflib>=0.1.38
+onnx>=1.16
+onnxruntime>=1.18
+matplotlib>=3.8
+pytest>=8.0

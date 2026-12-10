@@ -1,0 +1,8 @@
+{
+ "parameters": 9697,
+ "onnx_kb": 44.1,
+ "input_scale_uV": 26.049218224121095,
+ "cpu_1thread_ms_p50": 0.108,
+ "cpu_1thread_ms_p95": 0.166,
+ "max_abs_diff_vs_pytorch": 4.76837158203125e-07
+}

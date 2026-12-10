@@ -1,0 +1,14 @@
+{
+ "record": "chb01_03",
+ "seizure_s": [
+  2996.0,
+  3036.0
+ ],
+ "alarms_s": [
+  3003
+ ],
+ "latency_s": 7.0,
+ "false_alarms": [],
+ "step_ms_p50": 0.86,
+ "step_ms_p95": 1.32
+}

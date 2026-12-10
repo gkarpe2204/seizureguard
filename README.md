@@ -29,7 +29,7 @@ Per patient (detected · false alarms per hour · median delay):
 
 ![False alarms and delay by patient](docs/results_by_patient.png)
 
-The SVM is the better default: same sensitivity with fewer false alarms. The CNN detects slightly sooner and is the model meant for the Jetson. Patient chb08, with long seizures and frequent artifacts, drives most false alarms for both.
+The SVM is the better default: same sensitivity with fewer false alarms. The CNN detects slightly sooner and is the model meant for the Jetson. Patient chb08, whose seizures run up to three minutes, accounts for most false alarms for both models.
 
 ## How it works
 
@@ -83,7 +83,7 @@ tests/            unit tests
 ## Limitations
 
 - **Patient-specific.** Each model is trained on the same patient's other recordings, the standard CHB-MIT setting. Detecting seizures in a new, unseen patient is a harder problem not tested here.
-- **5 of 24 subjects.** These patients are common in the literature; results on all 24 will be lower for some patients.
+- **5 of the 24 cases.** Results on the remaining CHB-MIT cases will vary, and some are known to be harder.
 - **Offline filtering.** Cross-validation uses zero-phase filters. The streaming detector uses causal filters and was checked on one recording, not the full set.
 - **CPU timing, not device timing.** Latency was measured on a cloud CPU. Jetson and FPGA numbers belong in `hardware/`.
 - **Not a medical device.** For research and education only.
